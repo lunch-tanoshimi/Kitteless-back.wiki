@@ -66,52 +66,72 @@
 }
 ```
 
-　リクエスト：ユーザID、金額（決済云々は二の次）​
+## OCR API​
 
-　レスポンス：決済結果、切手コード​
+### Request
 
-　処理：​
+|  param  | type |
+| ---- | ---- |
+|  image  | String |
 
-　　決済を行う(外部API叩く or 叩いたフリ)​
+### Response
+|  param  | type | detail |
+| ---- | ---- | ---- |
+|  text  | Text | 読み取ったテキストブロックごとに配列かな |
+|  annotation | String | 1ブロックごとの読み取り結果 |
 
-　　切手コードを自動発番し、もろもろ決済テーブルにINSERT​
+#### preview
 
-　　​
+```
+{ 
+  text: [
+    { annotation: "123" },
+    { annotation: "456789" }
+  ]
+}
+```
 
-- OCR API​
 
-　リクエスト：画像​
+## 切手コード認証API​
 
-　レスポンス：OCRでの読み取り結果​
+### Request
 
-　処理：​
+|  param  | type |
+| ---- | ---- |
+|  userId  | String |
+| stampCode | String |
 
-　　LINEOCRに画像をリクエストして切手コード部分を取得​
+### Response
+|  param  | type | detail |
+| ---- | ---- | ---- |
+|  result  | String | 成功の場合 "success", それ以外はどうでもいいや |
 
-​​
+#### preview
 
-- 切手コード認証API​
+```
+{ 
+  result: "success"
+}
+```
 
-　リクエスト：ユーザID、切手コード​
 
-　レスポンス：認証結果​
+## 切手コード照合API​
 
-　処理：​
+### Request
 
-　　切手コードで決済テーブルをSELECT​
+|  param  | type |
+| ---- | ---- |
+|  image  | String |
 
-​
+### Response
+|  param  | type | detail |
+| ---- | ---- | ---- |
+|  result  | String | 成功の場合 "success", それ以外はどうでもいいや |
 
-## API(from 郵便局システム)​
+#### preview
 
-- 切手コード照合API​
-
-　リクエスト：画像​
-
-　レスポンス：照合結果​
-
-　処理：​
-
-　　LINEOCRに画像をリクエストして切手コード部分を取得​
-
-　　取得した切手コードで決済テーブルをSELECT
+```
+{ 
+  result: "success"
+}
+```
