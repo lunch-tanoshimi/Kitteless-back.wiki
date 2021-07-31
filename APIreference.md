@@ -7,39 +7,64 @@
 |  password  | String |
 
 ### Response
-|  param  | type |
-| ---- | ---- |
-|  result  | String |
+|  param  | type | detail |
+| ---- | ---- | ---- |
+|  result  | String | 成功の場合 "success", それ以外はどうでもいいや |
 
 #### preview
 
 ```
 { 
-  result: "true"
+  result: "success"
 }
 ```
 
-　処理：​
 
-　　ユーザ名、パスワードをユーザテーブルにINSERT​
+## ログインAPI​
 
-​
+### Request
 
-- ログインAPI​
+|  param  | type |
+| ---- | ---- |
+|  name  | String |
+|  password  | String |
 
-　リクエスト：ユーザ名、パスワード​
+### Response
+|  param  | type | detail |
+| ---- | ---- | ---- |
+|  userId  | String | ログイン失敗したときは空で入ってくればいい |
 
-　レスポンス：ログイン結果、ユーザID​
+#### preview
 
-　処理：​
+```
+{ 
+  userId: "123456789"
+}
+```
 
-　　ユーザ名、パスワードでユーザテーブルからSELECT​
+## 決済API​
 
-　　ユーザIDを取得​
+### Request
 
-　　​
+|  param  | type |
+| ---- | ---- |
+|  userId  | String |
+|  amount  | Int |
 
-- 決済API​
+### Response
+|  param  | type | detail |
+| ---- | ---- | ---- |
+|  paymentResult  | String | 成功の場合 "success", それ以外はどうでもいいや |
+| stampCode | String | |
+
+#### preview
+
+```
+{ 
+  paymentResult: "success",
+  stampCode: "123456789"
+}
+```
 
 　リクエスト：ユーザID、金額（決済云々は二の次）​
 
