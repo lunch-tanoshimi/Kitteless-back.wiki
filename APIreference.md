@@ -75,7 +75,7 @@
 }
 ```
 
-## OCR API​
+## 切手コード解析API​
 
 ### entrypoint 
 /extract
@@ -89,17 +89,15 @@
 ### Response
 |  param  | type | detail |
 | ---- | ---- | ---- |
-|  text  | Text | 読み取ったテキストブロックごとに配列かな |
-|  annotation | String | 1ブロックごとの読み取り結果 |
+|  text  | String | 読み取ったテキストを9桁の切手コードにして返却 |
+|  result | String | 9桁の切手コードとして読み取れない場合 "failure" |
 
 #### preview
 
 ```
 { 
-  text: [
-    { annotation: "123" },
-    { annotation: "456789" }
-  ]
+  text: "123456789", 
+  result: "success"
 }
 ```
 
