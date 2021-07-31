@@ -1,4 +1,7 @@
 ## アカウント登録API​
+### entrypoint 
+/register
+
 ### Request
 
 |  param  | type |
@@ -22,6 +25,9 @@
 
 ## ログインAPI​
 
+### entrypoint 
+/login
+
 ### Request
 
 |  param  | type |
@@ -43,6 +49,9 @@
 ```
 
 ## 決済API​
+
+### entrypoint 
+/payment
 
 ### Request
 
@@ -67,6 +76,9 @@
 ```
 
 ## OCR API​
+
+### entrypoint 
+/extract
 
 ### Request
 
@@ -94,6 +106,9 @@
 
 ## 切手コード認証API​
 
+### entrypoint 
+/stamp/authorize
+
 ### Request
 
 |  param  | type |
@@ -116,6 +131,9 @@
 
 
 ## 切手コード照合API​
+
+### entrypoint
+/stamp/verify
 
 ### Request
 
