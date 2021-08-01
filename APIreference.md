@@ -59,7 +59,13 @@ Empty
 ### Response
 |  param  | type | detail |
 | ---- | ---- | ---- |
-| chargeList | Map<Int, String> | 郵送料(Int)とサイズ規格(String)の組み合わせ |
+| chargeList | List<Charge> |  |
+
+### Charge
+|  param  | type | detail |
+| ---- | ---- | ---- |
+| amount | Integer | 郵送料金 |
+| standard | String | 規格 |
 
 ## 決済API​
 
