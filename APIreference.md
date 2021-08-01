@@ -164,3 +164,17 @@ Empty
   result: "success"
 }
 ```
+
+
+## 決済履歴API​
+
+### entrypoint
+/history
+
+### Request
+Empty
+
+### Response
+|  param  | type | detail |
+| ---- | ---- | ---- |
+| historyList | Map<Date, Int> | 決済した日付(Date)と決済金額(Int)の組み合わせ |
