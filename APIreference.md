@@ -48,6 +48,20 @@
 }
 ```
 
+## 郵送料一覧取得
+
+### entrypoint
+/charge
+
+### Request
+Empty
+
+### Response
+|  param  | type | detail |
+| ---- | ---- | ---- |
+| postalCharge | Int |  |
+| standard | String | サイズ規格 |
+
 ## 決済API​
 
 ### entrypoint 
