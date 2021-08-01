@@ -59,7 +59,7 @@ Empty
 ### Response
 |  param  | type | detail |
 | ---- | ---- | ---- |
-| chargeList | List<Charge> |  |
+| chargeList | List\<Charge\> |  |
 
 ### Charge
 |  param  | type | detail |
