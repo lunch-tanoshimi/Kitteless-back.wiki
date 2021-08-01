@@ -178,12 +178,15 @@ Empty
 /history
 
 ### Request
-Empty
+### Response
+|  param  | type |
+| ---- | ---- |
+|  userId  | String |
 
 ### Response
-|  param  | type | detail |
-| ---- | ---- | ---- |
-| historyList | List\<History\> |  |
+|  param  | type |
+| ---- | ---- |
+| historyList | List\<History\> |
 
 ### History
 |  param  | type | detail |
