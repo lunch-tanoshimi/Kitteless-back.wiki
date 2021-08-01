@@ -64,7 +64,7 @@ Empty
 ### Charge
 |  param  | type | detail |
 | ---- | ---- | ---- |
-| amount | Integer | 郵送料金 |
+| amount | Int | 郵送料金 |
 | standard | String | 規格 |
 
 ## 決済API​
@@ -188,5 +188,5 @@ Empty
 ### History
 |  param  | type | detail |
 | ---- | ---- | ---- |
-| history | LocalDateTime | 決済日時 |
+| dateTime | LocalDateTime | 決済日時 |
 | amount | Int | 決済金額 |
