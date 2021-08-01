@@ -185,8 +185,8 @@ Empty
 | ---- | ---- | ---- |
 | historyList | List\<History\> |  |
 
-### Charge
+### History
 |  param  | type | detail |
 | ---- | ---- | ---- |
-| history | Date | 決済日時 |
+| history | LocalDateTime | 決済日時 |
 | amount | Int | 決済金額 |
