@@ -183,4 +183,10 @@ Empty
 ### Response
 |  param  | type | detail |
 | ---- | ---- | ---- |
-| historyList | Map<Date, Int> | 決済した日付(Date)と決済金額(Int)の組み合わせ |
+| historyList | List\<History\> |  |
+
+### Charge
+|  param  | type | detail |
+| ---- | ---- | ---- |
+| history | Date | 決済日時 |
+| amount | Int | 決済金額 |
