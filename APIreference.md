@@ -59,8 +59,7 @@ Empty
 ### Response
 |  param  | type | detail |
 | ---- | ---- | ---- |
-| postalCharge | Int |  |
-| standard | String | サイズ規格 |
+| Map<Int, String> | 郵送料(Int)とサイズ規格(String)の組み合わせ |
 
 ## 決済API​
 
